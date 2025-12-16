@@ -1,0 +1,55 @@
+/* ===== Specialists Section ===== */
+.specialists {
+  padding: 60px 0;
+  background-color: #f5f5f5;
+}
+
+.specialists-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.specialists-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+/* ===== Specialists List ===== */
+.specialists-list {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* ===== Specialist Card ===== */
+.specialist-developer {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 260px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.specialist-developer__image {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.specialist-developer__name {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.specialist-developer__position {
+  font-size: 16px;
+  color: #777;
+}
